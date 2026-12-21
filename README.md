@@ -43,8 +43,8 @@ Three demo CSV files load automatically on first launch. Drop your own CSV to re
 
 ```bash
 # Clone the repo
-git clone https://github.com/bran9910/DataLens.git
-cd DataLens
+git clone https://github.com/bran9910/datalens.git
+cd datalens
 
 # Open directly (no AI features requiring CORS)
 open app.html
@@ -136,10 +136,11 @@ Compatible with LM Studio, vLLM, llama.cpp server, and other self-hosted models.
 ## 📁 Project Structure
 
 ```
-DataLens/
+datalens/
 ├── index.html       # Landing page
 ├── app.html         # Dashboard application — single self-contained file
 ├── demo.gif         # Demo recording
+├── LICENSE          # MIT License
 └── README.md        # This file
 ```
 
@@ -162,7 +163,7 @@ DataLens/
 
 ## 📄 License
 
-MIT — free to use, modify, and distribute.
+MIT — free to use, modify, and distribute. See [LICENSE](LICENSE).
 
 ---
 
