@@ -43,8 +43,8 @@ Three demo CSV files load automatically on first launch. Drop your own CSV to re
 
 ```bash
 # Clone the repo
-git clone https://github.com/bran9910/datalens.git
-cd datalens
+git clone https://github.com/bran9910/DataLens.git
+cd DataLens
 
 # Open directly (no AI features requiring CORS)
 open app.html
@@ -136,7 +136,7 @@ Compatible with LM Studio, vLLM, llama.cpp server, and other self-hosted models.
 ## 📁 Project Structure
 
 ```
-datalens/
+DataLens/
 ├── index.html       # Landing page
 ├── app.html         # Dashboard application — single self-contained file
 ├── demo.gif         # Demo recording
